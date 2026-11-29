@@ -112,6 +112,14 @@
     "publishedAt": "2026-07-29T08:58:05.902Z"
   },
   {
+    "id": "coregone-lavarello",
+    "name": "Coregone lavarello",
+    "scientificName": "Coregonus lavaretus",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/coregone-lavarello/chatgpt_primo-piano-habitat_2026-08-29T17-54-48.webp",
+    "publishedAt": "2026-11-29T06:30:04.487Z"
+  },
+  {
     "id": "corvina",
     "name": "Corvina",
     "scientificName": "Sciaena umbra",
