@@ -112,6 +112,14 @@
     "publishedAt": "2026-07-29T08:58:05.902Z"
   },
   {
+    "id": "chimaera-monstrosa",
+    "name": "Chimera",
+    "scientificName": "Chimaera monstrosa",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/chimaera-monstrosa/chatgpt_primo-piano-habitat_2026-10-22T10-00-31.webp",
+    "publishedAt": "2026-11-29T15:36:33.453Z"
+  },
+  {
     "id": "coregone-lavarello",
     "name": "Coregone lavarello",
     "scientificName": "Coregonus lavaretus",
