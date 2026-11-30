@@ -448,6 +448,14 @@
     "publishedAt": "2026-10-01T16:04:21.099Z"
   },
   {
+    "id": "pesce-gatto",
+    "name": "Pesce gatto",
+    "scientificName": "Ameiurus melas",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/pesce-gatto/chatgpt_primo-piano-habitat_2026-08-29T17-54-48.webp",
+    "publishedAt": "2026-11-30T06:30:03.224Z"
+  },
+  {
     "id": "pesce-gatto-americano",
     "name": "Pesce gatto americano",
     "scientificName": "Ictalurus punctatus",
