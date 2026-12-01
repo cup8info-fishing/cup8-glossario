@@ -752,6 +752,14 @@
     "publishedAt": "2026-10-04T05:30:06.778Z"
   },
   {
+    "id": "tinca",
+    "name": "Tinca",
+    "scientificName": "Tinca tinca",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/tinca/chatgpt_primo-piano-habitat_2026-08-30T18-53-56.webp",
+    "publishedAt": "2026-12-01T06:30:05.543Z"
+  },
+  {
     "id": "tombarello",
     "name": "Tombarello",
     "scientificName": "Auxis rochei",
