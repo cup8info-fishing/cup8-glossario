@@ -232,6 +232,14 @@
     "publishedAt": "2026-11-26T06:30:06.077Z"
   },
   {
+    "id": "lampreda-di-fiume",
+    "name": "Lampreda di fiume",
+    "scientificName": "Lampetra fluviatilis",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/lampreda-di-fiume/chatgpt_primo-piano-habitat_2026-08-31T00-09-05.webp",
+    "publishedAt": "2026-12-02T06:30:03.357Z"
+  },
+  {
     "id": "lampuga",
     "name": "Lampuga",
     "scientificName": "Coryphaena hippurus",
