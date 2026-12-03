@@ -240,6 +240,14 @@
     "publishedAt": "2026-12-02T06:30:03.357Z"
   },
   {
+    "id": "lampreda-di-mare",
+    "name": "Lampreda di mare",
+    "scientificName": "Petromyzon marinus",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/lampreda-di-mare/chatgpt_primo-piano-habitat_2026-08-31T00-40-20.webp",
+    "publishedAt": "2026-12-03T19:58:04.316Z"
+  },
+  {
     "id": "lampuga",
     "name": "Lampuga",
     "scientificName": "Coryphaena hippurus",
