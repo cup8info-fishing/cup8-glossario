@@ -48,6 +48,14 @@
     "publishedAt": "2026-09-30T05:30:06.429Z"
   },
   {
+    "id": "astice-europeo",
+    "name": "Astice europeo",
+    "scientificName": "Homarus gammarus",
+    "category": "invertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/astice-europeo/chatgpt_primo-piano-habitat_2026-09-01T20-23-50.webp",
+    "publishedAt": "2026-12-05T06:30:02.744Z"
+  },
+  {
     "id": "balenottera-comune",
     "name": "Balenottera comune",
     "scientificName": "Balaenoptera physalus",
