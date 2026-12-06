@@ -72,6 +72,14 @@
     "publishedAt": "2026-09-01T10:09:18.353Z"
   },
   {
+    "id": "cappa-santa",
+    "name": "Cappasanta",
+    "scientificName": "Pecten jacobaeus",
+    "category": "invertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/cappa-santa/chatgpt_primo-piano-habitat_2026-09-01T20-27-38.webp",
+    "publishedAt": "2026-12-06T06:30:04.067Z"
+  },
+  {
     "id": "carassio-dorato",
     "name": "Carassio dorato",
     "scientificName": "Carassius auratus",
