@@ -152,6 +152,14 @@
     "publishedAt": "2026-07-28T13:23:53.391Z"
   },
   {
+    "id": "cozza-nera",
+    "name": "Cozza nera",
+    "scientificName": "Mytilus galloprovincialis",
+    "category": "invertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/cozza-nera/chatgpt_primo-piano-habitat_2026-09-02T07-53-26.webp",
+    "publishedAt": "2026-12-07T06:30:06.229Z"
+  },
+  {
     "id": "delfino-comune",
     "name": "Delfino comune",
     "scientificName": "Delphinus delphis",
