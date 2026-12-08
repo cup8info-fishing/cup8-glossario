@@ -752,6 +752,14 @@
     "publishedAt": "2026-09-22T00:04:25.539Z"
   },
   {
+    "id": "stenella-striata",
+    "name": "Stenella striata",
+    "scientificName": "Stenella coeruleoalba",
+    "category": "resto",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/stenella-striata/chatgpt_primo-piano-habitat_2026-09-01T20-36-07.webp",
+    "publishedAt": "2026-12-08T06:30:03.300Z"
+  },
+  {
     "id": "storione-comune",
     "name": "Storione comune",
     "scientificName": "Acipenser sturio",
