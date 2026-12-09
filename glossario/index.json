@@ -136,6 +136,14 @@
     "publishedAt": "2026-11-29T15:36:33.453Z"
   },
   {
+    "id": "corallo-rosso",
+    "name": "Corallo rosso",
+    "scientificName": "Corallium rubrum",
+    "category": "resto",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/corallo-rosso/chatgpt_primo-piano-habitat_2026-09-04T13-58-10.webp",
+    "publishedAt": "2026-12-09T06:30:06.295Z"
+  },
+  {
     "id": "coregone-lavarello",
     "name": "Coregone lavarello",
     "scientificName": "Coregonus lavaretus",
