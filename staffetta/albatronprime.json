@@ -1,14 +1,14 @@
 {
   "pc": "AlbatronPrime",
-  "ora": "2026-12-14T06:40:00.232Z",
+  "ora": "2026-12-15T05:10:00.282Z",
   "corse": {
     "cron-nostradamus-daily-publish": {
-      "lastRun": "2026-12-14T05:10:00.263Z",
-      "lastStatus": "errore: fetch failed"
+      "lastRun": "2026-12-15T05:10:00.281Z",
+      "lastStatus": "running"
     },
     "cron-1786204762908": {
       "lastRun": "2026-12-14T06:40:00.231Z",
-      "lastStatus": "running"
+      "lastStatus": "ok"
     }
   }
 }
