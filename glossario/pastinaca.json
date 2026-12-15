@@ -1,0 +1,67 @@
+{
+  "id": "pastinaca",
+  "name": "Pastinaca",
+  "scientificName": "Dasyatis pastinaca",
+  "family": "Dasyatidae (Trigoni).",
+  "category": "pesce_vertebrato",
+  "description": "La pastinaca è riconoscibile dal corpo piatto con un disco pettorale a forma di rombo (leggermente più largo che lungo) e dal muso corto e ottuso. Il dorso si presenta di colore grigio, bruno o verde-olivastro, perlopiù liscio, mentre il ventre è biancastro con margini scuri. Specie dalle abitudini bentoniche, trascorre la maggior parte del tempo mimetizzata e insabbiata, lasciando emergere solo spiracoli e occhi. È nota e temuta per la sua lunghissima coda filiforme armata di uno o due aculei ossei seghettati e veleniferi usati per autodifesa se inavvertitamente calpestata o maneggiata, che causano punture estremamente dolorose all'uomo.",
+  "habits": "Visto l'attuale divieto assoluto di prelievo mirato, l'elenco sottostante riporta esclusivamente i metodi in cui questa razza è storicamente incappata o in cui resta tuttora vittima come cattura accidentale (bycatch), richiedendo sempre un rapido e prudente **catch & release**: * Pesca sportiva/ricreativa: *Surfcasting* e bolentino (pesca a fondo) innescando su fondali sabbiosi ed estuari. * Pesca professionale artigianale: Tramaglio e reti da posta, metodi con cui la specie viene catturata molto spesso nei mari italiani (es. Sicilia o Alto Adriatico). * Pesca professionale demersale: Palamiti di fondo e reti a strascico costiere, i cui impatti contribuiscono al rischio estinzione della specie.",
+  "habitat": "Predilige fondali sabbiosi, fangosi o detritici, ma tollera forti escursioni di salinità spingendosi spesso in ambienti salmastri come estuari e lagune costiere. La profondità tipica varia dai 5 ai 50 metri (frequentemente tra i 20 e i 35 m), sebbene si possa ritrovare sino a 200 metri lungo la piattaforma continentale.",
+  "diet": "Specie carnivora e predatrice bentonica; si nutre principalmente di crostacei (granchi, gamberi, misidacei, anfipodi), molluschi (bivalvi e cefalopodi), vermi policheti e piccoli pesci ossei di fondo.",
+  "size": {
+    "min": 40,
+    "max": 250
+  },
+  "averageSize": "Negli esemplari adulti, la larghezza del disco misura comunemente circa 40-45 cm.",
+  "weight": {
+    "min": 0,
+    "max": 14.6
+  },
+  "pesoText": "14,6 kg (peso massimo tipicamente accertato e validato per la specie).",
+  "maxAge": "È stimata tra i 10 e i 16 anni in natura, con record di longevità accertata fino a 21 anni per individui vissuti in cattività.",
+  "locations": [
+    "Tirreno",
+    "Adriatico",
+    "Ionio",
+    "Sardegna",
+    "Sicilia",
+    "Mediterraneo",
+    "Atlantico"
+  ],
+  "regioniText": "È diffusa in tutto il Mar Mediterraneo (inclusi Adriatico, Ionio, Tirreno, Ligure e le coste di Sicilia e Sardegna), nell'Oceano Atlantico nord-orientale e nel Mar Nero.",
+  "iucnStatus": "VU (Vulnerabile) — La specie mostra un grave e continuo declino demografico (superiore al 30%) guidato dall'elevata pressione di pesca costiera e dal degrado degli habitat.",
+  "fishingRequirements": "Non ci sono misure minime o fermi biologici poiché **ne è assolutamente vietata la pesca, la ritenzione a bordo, lo sbarco e la vendita** in tutto il Mediterraneo. A seguito dell'inserimento nell'Allegato II della Convenzione di Barcellona (recepita dalla GFCM), i pescatori sportivi e commerciali hanno il severo obbligo di rilasciare immediatamente e in modo incolume qualsiasi esemplare catturato accidentalmente.",
+  "badges": {
+    "protected": true,
+    "alien": null,
+    "venomous": true,
+    "stinging": false,
+    "vulnerable": false
+  },
+  "curiosita": "<p>🐟 <strong>Chi è</strong>\nOrdini &quot;pastinaca&quot; al ristorante e magari ti aspetti una dolce e innocua radice bianca. E invece, in molte zone d&#39;Italia, un tempo finiva nel piatto un predatore dei fondali storicamente temuto per il suo pugnale velenoso. La pastinaca, o trigone comune (<em>Dasyatis pastinaca</em>; denominazione ufficiale: «Trigone», DM 16/04/2025), è un affascinante pesce cartilagineo appartenente alla famiglia dei Dasyatidae, parente prossimo di squali e razze. </p>\n<p>È un vero e proprio tappeto volante del mare. Le dimensioni tipiche di un esemplare adulto si aggirano sui 40-45 cm di larghezza del disco, ma i giganti della specie possono allargarsi fino a un metro e mezzo e raggiungere i <strong>2,5 metri di lunghezza totale</strong> (coda inclusa), per un peso massimo confermato di 14,6 kg.</p>\n<p>Sulla sua longevità le fonti litigano un po&#39;: c&#39;è chi stima una vita massima di 10 anni e chi ha calcolato che in natura possa spegnere tranquillamente le 16 candeline (superando i 20 anni in cattività). In ogni caso, è un predatore che si prende i suoi tempi per crescere e maturare.</p>\n<p>🔍 <strong>Come riconoscerlo</strong>\nImmagina un aquilone di carne. Il corpo è un <strong>disco piatto a forma di rombo</strong>, leggermente più largo che lungo, terminante in un muso corto e ottuso. Il dorso è liscio, perfetto per fondersi con il fondale: varia dal grigio al bruno o verde-olivastro, spesso con una sfumatura giallastra intorno agli occhi (che stanno ben in cima al capo, subito davanti ai buchi per respirare, gli spiracoli). Il ventre è invece biancastro con i bordi scuri. </p>\n<p>Totalmente priva di pinne dorsali, la sua firma inconfondibile è la <strong>lunghissima coda a frusta</strong> (misura circa una volta e mezza la lunghezza del corpo), alla cui base spiccano uno o due aculei ossei seghettati. Nelle pastinache più grandi e anziane può comparire una fila di piccoli tubercoli lungo la linea centrale della schiena.</p>\n<p>Attenzione a non farti confondere dai cugini. Si distingue dal trigone spinoso (<em>Dasyatis centroura</em>) perché quest&#39;ultimo ha una coda ancora più lunga (fino a due volte il disco) e tempestata di grosse spine; si differenzia dal trigone viola (<em>Pteroplatytrygon violacea</em>) perché quest&#39;ultimo ha il muso molto arrotondato e un ventre di colore scuro. Per distinguerlo dalla rarissima <em>Dasyatis tortonesei</em>, infine, un biologo gli guarderebbe in bocca: la nostra pastinaca ha la corona dei denti liscia.</p>\n<p>Essendo popolarissima, nei dialetti prende mille nomi: a Fano è la <em>Burchia</em> o <em>Buchia</em>, in Dalmazia storicamente era il <em>Tomazzo</em>, mentre nei porti del Mediterraneo potresti sentirla chiamare <em>Ciocciu</em>, <em>Ferazza</em>, <em>Bastanago</em> o <em>Vastanaga</em>.</p>\n<p>🌊  <strong>Habitat e abitudini</strong>\nAbitudini decisamente &quot;da divano&quot;. È una <strong>specie bentonica</strong>, vive cioè a stretto contatto col fondo marino. Predilige i <strong>fondali sabbiosi, fangosi o detritici</strong>, dove passa le giornate insabbiata, lasciando emergere solo occhi e spiracoli. Il suo regno va dall&#39;Atlantico nord-orientale a tutto il Mediterraneo e al Mar Nero. È capace di spingersi fino a 200 metri di profondità, ma bazzica preferibilmente nelle acque calde e costiere tra i 5 e i 35 metri, non disdegnando frequenti incursioni in estuari e lagune grazie alla sua tolleranza agli sbalzi di salinità.</p>\n<p>Cosa mangia? È un predatore formidabile e carnivoro. Usa l&#39;effetto sorpresa per risucchiare crostacei, molluschi (cefalopodi e bivalvi), vermi policheti e piccoli pesci ossei che vivono sul fondo. Se di giorno se ne sta prevalentemente nascosta a poltrire, <strong>si attiva molto di notte e al crepuscolo</strong>, ore in cui sfodera le sue doti di cacciatrice. Solitamente solitaria, non è raro avvistarla in piccoli gruppetti socievoli. </p>\n<p>La riproduzione è <strong>ovovivipara</strong>: le uova si schiudono direttamente nel grembo materno. Dopo una gestazione di circa 4-6 mesi, la femmina partorisce da 4 a 9 piccoli (lunghi appena 12 cm) già perfettamente formati e indipendenti. Le aggregazioni in acque basse in primavera ed estate sono spesso legate proprio a questi ritrovi amorosi o al parto.</p>\n<p>🎣 <strong>Pesca e rapporto con l&#39;uomo</strong>\nLa pastinaca non è quasi mai l&#39;obiettivo primario della pesca commerciale, ma finisce costantemente vittima delle reti come <strong>cattura accidentale (bycatch)</strong>. Capita spesso nelle reti a strascico, nei tramagli, nelle reti da posta artigianali e nei palamiti di fondo. Anche i pescatori sportivi che praticano surfcasting o bolentino dalla barca si ritrovano spesso le lenze in trazione per via di questo pesce. </p>\n<p>Per via dell&#39;aculeo velenoso, i pescatori la maneggiano con prudenza, tanto che purtroppo c&#39;è l&#39;abitudine di tranciarle di netto la coda appena issata a bordo, prima di rigettarla in mare, compromettendone le chance di sopravvivenza al rilascio. Oggi il suo stato di conservazione è serio: è classificata come <strong>Vulnerabile (VU)</strong> nella Lista Rossa IUCN a livello globale e mediterraneo. Il grave e continuo declino demografico è guidato da una pressione di pesca incessante sotto costa e dalla sua bassa resilienza (fa pochissimi piccoli all&#39;anno).</p>\n<p>🍴 <strong>A tavola</strong>\nUna volta le ali (le grandi pinne pettorali) si mangiavano: lo scheletro è di cartilagine, senza lische. Oggi però la pesca, la detenzione a bordo, lo sbarco e la vendita della specie sono vietati, quindi non si porta in tavola. Le &quot;ali di razza&quot; che si trovano in pescheria appartengono ad altre specie (<em>Raja</em> spp.).</p>\n<p>🤩 <strong>Lo sapevi che…</strong></p>\n<ul>\n<li><strong>L&#39;equivoco nel piatto:</strong> Il termine italiano <em>pastinaca</em> definisce in realtà due esseri viventi completamente diversi: il nostro trigone e una radice biancastra, dolciastra, lontana parente della carota (<em>Pastinaca sativa</em>). L&#39;omonimia ha creato secoli di paradossi culinari, tanto che già il gastronomo romano Apicio proponeva ricette per pastinache fritte o condite con agrodolce, riferendosi ovviamente alla radice e non al pesce armato!</li>\n<li><strong>Un pugnale ricaricabile:</strong> L&#39;aculeo velenoso sulla coda non è un osso o una spina dorsale come per altri pesci, bensì un &quot;denticolo dermico&quot; modificato: sostanzialmente, una gigantesca squama dentata. Può raggiungere i 35 cm di lunghezza e, fatto incredibile, viene perso periodicamente per essere rigenerato e sostituito da uno nuovo.</li>\n<li><strong>Il radar da caccia:</strong> Sebbene si affidi a vista e olfatto, per scovare le prede totalmente nascoste sotto la sabbia sfrutta una rete di elettrosensori (le ampolle di Lorenzini). Queste &quot;antenne&quot; le permettono di percepire i minuscoli campi bioelettrici generati dai muscoli dei granchi e dei pesci sepolti nel fondale.</li>\n<li><strong>Il &quot;trenino&quot; degli opportunisti:</strong> I subacquei osservano talvolta un comportamento molto peculiare chiamato <em>ray feed</em>. Si mettono in fila indiana, nuotando incollati l&#39;uno all&#39;altro rasente la sabbia: gli esemplari nelle retrovie aspettano comodamente che la prima pastinaca del gruppo fiuti e scovi un bel boccone nel fango, per cercare di approfittarne senza fare fatica.</li>\n</ul>\n",
+  "ricette": [],
+  "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_primo-piano-habitat_2026-09-04T14-15-21.webp",
+  "gallery": [
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_primo-piano-habitat_2026-09-04T14-15-21.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_habitat-largo_2026-09-04T14-15-23.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_azione_2026-09-04T14-15-25.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_sociale_2026-09-04T14-15-26.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_dettaglio-hd_2026-09-05T12-29-23.webp"
+  ],
+  "source": "atlas",
+  "publishedAt": "2026-12-15T06:40:03.051Z",
+  "classification": {
+    "zones": [
+      "costa"
+    ],
+    "habitat": "costa",
+    "source": "FishBase",
+    "evidence": "Marine; brackish; demersal; depth 5-200 m",
+    "water": {
+      "marine": true,
+      "brackish": true,
+      "fresh": false
+    },
+    "at": "2026-12-15T06:40:03.810Z"
+  }
+}

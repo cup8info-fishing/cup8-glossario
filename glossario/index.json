@@ -448,6 +448,14 @@
     "publishedAt": "2026-10-17T05:30:37.887Z"
   },
   {
+    "id": "pastinaca",
+    "name": "Pastinaca",
+    "scientificName": "Dasyatis pastinaca",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/pastinaca/chatgpt_primo-piano-habitat_2026-09-04T14-15-21.webp",
+    "publishedAt": "2026-12-15T06:40:03.051Z"
+  },
+  {
     "id": "serranus-cabrilla",
     "name": "Perchia",
     "scientificName": "Serranus cabrilla",
