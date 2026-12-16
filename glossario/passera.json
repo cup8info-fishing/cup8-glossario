@@ -1,0 +1,64 @@
+{
+  "id": "passera",
+  "name": "Passera",
+  "scientificName": "Platichthys flesus",
+  "family": "Pleuronectidae.",
+  "category": "pesce_vertebrato",
+  "description": "La passera è un pesce piatto dalla inconfondibile forma ovale e compressa, maestro di mimetismo notturno: possiede un dorso bruno-olivastro con macchie giallo-arancio per confondersi sul fondo e un ventre cieco bianco perlaceo. Pur essendo prevalentemente \"destrorsa\", in alcune popolazioni fino a un terzo degli individui è \"mancino\", con gli occhi a sinistra, cosa insolita per un pesce piatto destrorso. A differenza della platessa (con cui spesso viene scambiata) la si riconosce dalla presenza di una fila di ruvidi tubercoli ossei e spinosi alla base delle pinne dorsale, anale e lungo la linea laterale.",
+  "habits": "- **Pesca sportiva (da riva):** Le tecniche ideali sono il *surfcasting* o la pesca a fondo. Come esche sono graditi soprattutto vermi (come l'arenicola), ma data la sua voracità può attaccare granchi molli e piccoli tranci di pesce come lo sgombro. Essendo un cacciatore visivo su fondali mossi, l'impiego di una perlina fosforescente, rossa o arancione in prossimità dell'amo si rivela una strategia altamente attrattiva. - **Pesca professionale:** Esercitata mediante reti a strascico, reti da posta e soprattutto l'uso di \"rapidi\" (attrezzi specifici progettati per dissotterrare pesci piatti dai fondali sabbiosi costieri, frequenti in Adriatico).",
+  "habitat": "Specie bentonica ed eurialina, vive adagiata su fondali sabbiosi, fangosi o ciottolosi a basse profondità (tra 0 e 55 metri, spingendosi al largo fino a 100 m in inverno). Sopporta ampie variazioni di salinità, frequentando estuari e lagune (come in Veneto) e risalendo stabilmente il corso dei fiumi di acqua dolce per svariati chilometri.",
+  "diet": "Carnivora e opportunista; la dieta adulta comprende invertebrati bentonici, molluschi bivalvi, gasteropodi, anellidi policheti, crostacei (gamberi e anfipodi) e piccoli pesci. I giovani di età inferiore all'anno si cibano di plancton, ostracodi e larve di insetti.",
+  "size": {
+    "min": 20,
+    "max": 60
+  },
+  "averageSize": "20 - 40 cm.",
+  "weight": {
+    "min": 0,
+    "max": 2.93
+  },
+  "pesoText": "2,93 kg.",
+  "maxAge": "15 anni.",
+  "locations": [
+    "Adriatico",
+    "Mediterraneo",
+    "Atlantico"
+  ],
+  "regioniText": "Ampiamente diffusa nelle acque costiere italiane, con particolare concentrazione nell'Alto Adriatico, ma presente anche in gran parte del Mar Mediterraneo, Mar Nero, Mar d'Azov e sulle coste dell'Atlantico nord-orientale dal Mar Bianco al Nord Africa.",
+  "iucnStatus": "LC (Minor Preoccupazione / Least Concern) – Specie globalmente stabile e molto prolifica per il vasto areale, tuttavia registra sofferenze a livello di stock locali (come in alcune zone di Mar Baltico o estuari inquinati) per via di pesca intensiva a strascico, perdita di habitat ed eutrofizzazione.",
+  "fishingRequirements": "In Italia la misura minima di cattura della passera (passera pianuzza) è di 15 cm, fissata dall'art. 87 del D.P.R. 1639/1968, con una tolleranza del 10% sul pescato (art. 91). Non esiste un fermo biologico dedicato alla passera: il fermo italiano riguarda gli attrezzi con cui si pesca (reti a strascico e sfogliare-rapidi), con periodi che cambiano ogni anno e per compartimento marittimo.",
+  "badges": {
+    "protected": false,
+    "alien": null,
+    "venomous": false,
+    "stinging": false,
+    "vulnerable": false
+  },
+  "curiosita": "<p>🐟 <strong>Chi è</strong>\nImmagina un pesce che nasce come un normale pesciolino simmetrico, ma che crescendo decide di &quot;spalmare&quot; la sua vita sul fondo del mare, migrando letteralmente un occhio sull&#39;altro lato della testa. Questa è la passera, scientificamente <em>Platichthys flesus</em>, un affascinante membro della famiglia dei Pleuronectidae. </p>\n<p>Gli adulti stanno di solito fra i 20 e i 40 cm, anche se le fonti non concordano sulla taglia comune; il massimo documentato è di 60 cm per quasi 3 kg di peso. Ed è un pesce che si prende il suo tempo: se riesce a evitare predatori e reti, può vivere fino a ben 15 anni.</p>\n<p>🔍 <strong>Come riconoscerlo</strong>\nLa passera ha un corpo ovale e fortemente compresso, perfetto per vivere costantemente adagiata sul fianco. Il dorso, che in realtà è il lato destro del corpo, sfoggia una tinta bruno-olivastra o grigio-verde, picchiettata da irregolari macchie rossastre o arancioni che le permettono di mimetizzarsi alla perfezione con il fondale grazie a speciali cellule cromatiche della pelle. Il lato cieco, quello che poggia in modo invisibile sulla sabbia, è invece di un bianco perlaceo. La pinna dorsale corre quasi per tutta la schiena fino al peduncolo caudale — cioè la porzione finale del corpo a cui si attacca la coda — ed è totalmente priva di spine pungenti.</p>\n<p>Se vi capita di pescarla o comprarla, ecco il vero trucco da lupo di mare per non farvi ingannare: passate un dito alla base delle pinne e lungo la linea laterale. Sentirete una fila di placchette ossee e tubercoli ruvidi e spinosi. Questo test tattile vi salva dalla classica confusione con la cugina più blasonata, la platessa (<em>Pleuronectes platessa</em>), che ha invece la pelle liscia come seta e una fila di 4-7 creste ossee dietro gli occhi. Inoltre, i puntini rossi della passera sono decisamente meno brillanti rispetto a quelli della platessa. </p>\n<p>Come ogni pesce che bazzica vicino a riva, i nomi dialettali si sprecano. Se nella Laguna di Venezia i pescatori la chiamano affettuosamente &quot;pasarìn&quot;, oltremanica nei paesi anglosassoni è nota con nomi più aspri come &quot;fluke&quot; o &quot;butt&quot;.</p>\n<p>🌊  <strong>Habitat e abitudini</strong>\nLa passera è una vera esploratrice ed è diffusa dal Mar Bianco fino al Mediterraneo e al Mar Nero, dove ama colonizzare i fondali sabbiosi, ciottolosi o fangosi a basse profondità, di solito tra 1 e 50 metri. Ma la sua dote più incredibile è l&#39;essere <em>eurialina</em>, una parola complessa che significa semplicemente che sa sopportare sbalzi pazzeschi di salinità. È l&#39;unico pesce piatto europeo che non si fa alcun problema a risalire l&#39;acqua dolce dei fiumi per svariati chilometri (è stata avvistata persino nel fiume Severn in Inghilterra) per trascorrere l&#39;estate a nutrirsi nelle foci prima di tornare in mare aperto.</p>\n<p>È un cacciatore <em>bentonico</em> (legato cioè al fondale), solitario e dalle abitudini prevalentemente notturne: di giorno sta insabbiata e quasi invisibile, di notte pattuglia attivamente il fondo per riempirsi la pancia. Il suo menù cambia con l&#39;età: da giovane fa incetta di plancton e larve di insetto, ma da adulta passa a divorare molluschi bivalvi (come cozze e vongole, a cui trancia di netto i sifoni), vermi policheti, gamberetti e piccoli pesciolini da fondale come i ghiozzi. </p>\n<p>Quando arriva l&#39;inverno, sente il richiamo della riproduzione e si sposta verso acque marine un po&#39; più fonde (20-50 metri). Qui la femmina può deporre un quantitativo impressionante di uova, da centinaia di migliaia fino a oltre due milioni! Queste uova sono pelagiche, cioè galleggiano libere nella colonna d&#39;acqua. Nel Mar Baltico, però, c&#39;è una specie praticamente identica, la passera del Baltico (<em>Platichthys solemdali</em>), che per non far affondare le uova nell&#39;acqua poco salata ha imparato a deporre uova che si posano direttamente sul fondo.</p>\n<p>🎣 <strong>Pesca e rapporto con l&#39;uomo</strong>\nI professionisti la pescano principalmente con reti a strascico, reti da posta e rapidi. Mentre nel Mare del Nord e nel Baltico vanta un enorme mercato commerciale, nel Mediterraneo ha un ruolo un po&#39; più da comprimaria, sebbene sia molto ambita dai pescatori sportivi: abbocca con voracità alle lenze a fondo innescate con vermi e molluschi e garantisce un grande divertimento da riva. L&#39;acquacoltura della passera è invece del tutto trascurabile o ferma allo stadio sperimentale a causa della sua crescita lenta: tutto ciò che arriva in padella è selvaggio.</p>\n<p>A livello globale è considerata a &quot;Rischio Minimo&quot; (Least Concern) dalla IUCN grazie all&#39;areale immenso in cui prospera. Ciononostante, non c&#39;è da dormire tranquilli: le popolazioni mediterranee, come quelle un tempo floride dell&#39;Alto Adriatico e della Laguna Veneta, sono in fortissimo declino. L&#39;innalzamento delle temperature marine stressa questi animali che preferiscono acque fresche, mentre il degrado delle lagune costiere e gli attacchi costanti da parte dei cormorani ne stanno letteralmente decimando i numeri a livello locale.</p>\n<p>🍴 <strong>A tavola</strong>\nLa stagione di pesca copre l&#39;intero anno, ma per non danneggiare la specie è raccomandabile evitarne il consumo nei mesi della riproduzione, tra l&#39;inverno e la primavera, quando le carni sono scariche.\nAl banco della pescheria è fondamentale valutarne la freschezza con piglio esperto: guardatela dritta in volto. L&#39;occhio deve essere sporgente, limpido, con la pupilla nera e non opaca. Controllate le branchie: se sono di un bel rosso vivace e senza muchi lattiginosi, ci siamo. Premete un dito sulle sue carni: devono essere toniche e sode, senza che vi resti stampata l&#39;impronta. La pelle iridescente e intatta e un delicato odore di alghe chiudono l&#39;ispezione perfetta.</p>\n<p>In cucina ha un difetto (ha molta lisca) ma un enorme pregio: offre carni bianche, magre e digeribili, ricche di proteine e fosforo. L&#39;abbinamento classico che i pescatori del Nord Europa adorano è la passera servita semplicemente infarinata e fritta o cotta &quot;alla mugnaia&quot; con tanto burro e patate di contorno. Qui da noi, squisiti sono anche i <strong>filetti al cartoccio</strong>, impreziositi da agrumi o pomodorini. Il consiglio d&#39;oro ai fornelli? È un pesce dalle carni tenere che si sfaldano e asciugano in un attimo, quindi la cottura deve essere breve e dolce.</p>\n<p>🤩 <strong>Lo sapevi che…</strong></p>\n<ul>\n<li><strong>I mancini del mare:</strong> La passera è geneticamente programmata per essere un pesce piatto &quot;destrorso&quot;, ovvero per avere entrambi gli occhi sul lato destro. Eppure, in modo insolito per un pesce piatto destrorso, in alcune popolazioni fino a un terzo degli esemplari sviluppa la &quot;sinistrorsità&quot;, migrando entrambi gli occhi sul fianco sinistro! Un vero mistero evolutivo.</li>\n<li><strong>Scarpe con le pinne:</strong> Durante la Seconda Guerra Mondiale in Danimarca c&#39;era una tale penuria di cuoio e pelle animale che i conciatori ripiegarono sulla pelle robusta dei pesci piatti per ricavarne scarpe e altri accessori.</li>\n<li><strong>Estuari che cambiano il sesso:</strong> In alcuni fiumi del Regno Unito, come il Mersey, l&#39;inquinamento da sostanze chimiche industriali simili agli ormoni ha causato un fenomeno inquietante. Tra il 1996 e il 2001, è stato documentato che una quota significativa delle passere maschio diventava &quot;intersessuale&quot;, iniziando a sintetizzare vitellogenina, la proteina che serve alle femmine per creare il tuorlo delle uova.</li>\n<li><strong>Sulle mense del Medioevo:</strong> Analizzando lische e scarti nei siti archeologici europei, è stato scoperto che durante il primo Medioevo la passera era il pesce piatto più mangiato nei siti costieri del Nord Europa, prima che altre specie la soppiantassero.</li>\n</ul>\n",
+  "ricette": [],
+  "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/passera/chatgpt_primo-piano-habitat_2026-09-04T14-16-17.webp",
+  "gallery": [
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/passera/chatgpt_primo-piano-habitat_2026-09-04T14-16-17.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/passera/chatgpt_azione_2026-09-04T14-16-32.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/passera/chatgpt_dettaglio-hd_2026-09-04T14-16-34.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/passera/chatgpt_habitat-largo_2026-09-05T13-07-57.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/passera/chatgpt_sociale_2026-09-05T13-08-00.webp"
+  ],
+  "source": "atlas",
+  "publishedAt": "2026-12-16T06:40:03.834Z",
+  "classification": {
+    "zones": [
+      "acquadolce",
+      "costa"
+    ],
+    "habitat": "acquadolce",
+    "source": "FishBase",
+    "evidence": "Marine; freshwater; brackish; demersal; depth 1-100 m",
+    "water": {
+      "marine": true,
+      "brackish": true,
+      "fresh": true
+    },
+    "at": "2026-12-16T06:40:04.873Z"
+  }
+}
