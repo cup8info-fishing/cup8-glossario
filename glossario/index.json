@@ -80,6 +80,14 @@
     "publishedAt": "2026-12-06T06:30:04.067Z"
   },
   {
+    "id": "cappone-gallinella",
+    "name": "Cappone gallinella",
+    "scientificName": "Chelidonichthys lucerna",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/cappone-gallinella/chatgpt_primo-piano-habitat_2026-09-04T14-17-19.webp",
+    "publishedAt": "2026-12-18T06:30:04.737Z"
+  },
+  {
     "id": "carassio-comune",
     "name": "Carassio comune",
     "scientificName": "Carassius carassius",
