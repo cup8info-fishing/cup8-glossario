@@ -64,6 +64,14 @@
     "publishedAt": "2026-09-29T05:30:04.451Z"
   },
   {
+    "id": "barracuda-mediterraneo",
+    "name": "Barracuda mediterraneo",
+    "scientificName": "Sphyraena viridensis",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/barracuda-mediterraneo/chatgpt_primo-piano-habitat_2026-09-04T14-14-48.webp",
+    "publishedAt": "2026-12-23T06:30:04.896Z"
+  },
+  {
     "id": "boga",
     "name": "Boga",
     "scientificName": "Boops boops",
