@@ -208,6 +208,14 @@
     "publishedAt": "2026-12-07T06:30:06.229Z"
   },
   {
+    "id": "dattero-di-mare",
+    "name": "Dattero di mare",
+    "scientificName": "Lithophaga lithophaga",
+    "category": "invertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/dattero-di-mare/chatgpt_primo-piano-habitat_2026-09-05T13-11-43.webp",
+    "publishedAt": "2026-12-25T06:30:03.446Z"
+  },
+  {
     "id": "delfino-comune",
     "name": "Delfino comune",
     "scientificName": "Delphinus delphis",
