@@ -1,0 +1,71 @@
+{
+  "id": "manta-mediterranea",
+  "name": "Diavolo di mare",
+  "scientificName": "Mobula mobular",
+  "family": "Mobulidae (spesso inquadrata storicamente e in alcune liste nella famiglia Myliobatidae).",
+  "category": "pesce_vertebrato",
+  "description": "Il \"diavolo di mare\" è un grande ma pacifico batoideo dal dorso blu-nerastro e ventre bianco, dotato di due enormi pinne pettorali a forma di ala e caratteristiche appendici cefaliche simili a \"corna\". Riconoscibile per il suo stile di nuoto elegante che ricorda un \"volo\" subacqueo, è l'unica mobula al mondo dotata di un corto aculeo seghettato situato alla base della coda, dietro la pinna dorsale, che utilizza come estrema difesa.",
+  "habits": "Nessuna tecnica è consentita. Da esperto e sportivo raccomando il rispetto totale: in quanto protetta da convenzioni internazionali (Berna, Bonn, Barcellona, CITES) ed europee, la Manta mediterranea non deve mai essere il bersaglio di alcun tipo di pesca. Nel caso di allamata accidentale (su lenze, palamiti o reti), ogni pescatore ha l'obbligo di tagliare il terminale e rilasciare l'animale in mare il più velocemente possibile e in condizioni di massima vitalità, evitando assolutamente di issarlo o manipolarlo per i lobi cefalici per non causare danni agli organi interni.",
+  "habitat": "Specie pelagica ed epipelagica (mare aperto), si muove frequentemente nei primi 50 metri d'acqua, sopra le piattaforme continentali e vicino a isole oceaniche produttive, ma è in grado di eseguire rapide immersioni fino a 600-700 metri, potendo arrivare occasionalmente ad oltre 1.100 m di profondità.",
+  "diet": "Filtratore planctofago; si ciba prevalentemente di zooplancton (krill/eufausiacei come *Meganyctiphanes norvegica*), piccoli crostacei e piccoli pesci pelagici che si muovono in banchi (es. acciughe e sardine) incanalandoli in bocca grazie ai lobi cefalici.",
+  "size": {
+    "min": 180,
+    "max": 650
+  },
+  "averageSize": "Per gli esemplari adulti la larghezza del disco è mediamente compresa tra 180 cm e 280 cm (comunemente attorno ai 2-3 metri).",
+  "weight": {
+    "min": 0,
+    "max": 1500
+  },
+  "pesoText": "Oltre una tonnellata, con picchi registrati fino a 1.500 kg (1,5 tonnellate).",
+  "maxAge": "La longevità per questo elasmobranco è stimata tra i 15 e i 20 anni di vita.",
+  "locations": [
+    "Tirreno",
+    "Adriatico",
+    "Ionio",
+    "Mar Ligure",
+    "Sicilia",
+    "Mediterraneo",
+    "Atlantico"
+  ],
+  "regioniText": "Diffusa in tutto il Mar Mediterraneo (in particolare Mar Ligure, Tirreno, Stretto di Messina, Canale di Sicilia, Mare Adriatico, Ionio e bacino di Levante) e presente anche nelle limitrofe acque dell'Atlantico orientale.",
+  "iucnStatus": "CR (Critically Endangered - In Pericolo Critico) a livello globale, classificazione dovuta alla drammatica mortalità per catture accidentali (bycatch) e al tasso riproduttivo bassissimo (genera un solo piccolo ogni 1-3 anni).",
+  "fishingRequirements": "La specie è sottoposta a rigida tutela assoluta (semaforo rosso in Italia); non esistono misure minime legali o periodi di fermo poiché è **severamente vietato** pescarla, detenerla a bordo, trasbordarla o venderla in qualsiasi momento (anche in caso di esemplare rinvenuto morto).",
+  "badges": {
+    "protected": true,
+    "alien": null,
+    "venomous": false,
+    "stinging": false,
+    "vulnerable": false
+  },
+  "curiosita": "<p>🐟 <strong>Chi è</strong></p>\n<p>Immagina un fantasma scuro ed elegante che &quot;vola&quot; silenzioso appena sotto il pelo dell&#39;acqua, con un&#39;apertura alare che fa impallidire un piccolo aereo. Parliamo del <strong>diavolo di mare</strong> o manta mediterranea, il cui nome scientifico è <em>Mobula mobular</em>. Attenzione al nome: non è una vera manta, cioè una delle mante giganti dei mari tropicali, ma una mobula, sua parente stretta. Nelle norme che la tutelano compare come «diavolo di mare». </p>\n<p>Sulla sua carta d&#39;identità le fonti litigano un po&#39;: c&#39;è chi lo inserisce nella famiglia dei <strong>Myliobatidae</strong> e chi in quella dei <strong>Mobulidae</strong> — probabilmente dipende da quale scuola di classificazione tassonomica si preferisce seguire. Quello che mette tutti d&#39;accordo sono le sue dimensioni colossali. La larghezza tipica del suo disco a forma di rombo si aggira tra i 2 e i 3 metri, ma i giganti di questa specie possono sfiorare i <strong>5,5 metri di larghezza</strong> e i 6,5 metri di lunghezza totale, arrivando a pesare la bellezza di <strong>1.500 kg</strong> (una tonnellata e mezzo!). </p>\n<p>La sua longevità non è conosciuta con precisione millimetrica, ma si stima che questi giganti pacifici possano vivere serenamente per almeno 15-20 anni, solcando i mari a ritmi lenti e costanti.</p>\n<p>🔍 <strong>Come riconoscerlo</strong></p>\n<p>Il corpo del diavolo di mare è inconfondibile, schiacciato e largo, con due immense <strong>pinne pettorali a forma di ala</strong>. Il dorso è nero o blu ardesia con riflessi brunastri, decorato da una spessa banda nera che va da occhio a occhio, circondata da sfumature grigio-biancastre. Il ventre, invece, è di un bianco candido e brillante, a volte macchiato di scuro. </p>\n<p>Il tratto che gli ha regalato il suo nome demoniaco è sulla testa: due possenti <strong>pinne cefaliche</strong> che sembrano vere e proprie corna. La bocca si apre dritta e ampia sul lato inferiore, mentre la coda è sottile e lunghissima, come una frusta. Ed è proprio alla base della coda (il <em>peduncolo caudale</em>) che nasconde il suo segreto: un corto <strong>aculeo seghettato</strong>, situato subito dietro la piccola pinna dorsale dalla punta bianca.</p>\n<p>È facilissimo confondersi. In passato, si credeva che il Mediterraneo fosse visitato da mante oceaniche (<em>Mobula birostris</em>) smarrite, ma in realtà erano enormi diavoli di mare. E per oltre un secolo gli scienziati hanno creduto che la <em>Mobula japanica</em>, diffusa negli oceani di tutto il mondo, fosse una cugina diversa. Recenti studi genetici hanno svelato l&#39;arcano: sono esattamente la stessa specie! La nostra <em>Mobula mobular</em> è in realtà un cittadino globale. Un&#39;altra parente stretta è la <em>Mobula hypostoma</em> (mobula minore), che però è molto più piccola e, a differenza del nostro diavolo, non ha l&#39;aculeo sulla coda.</p>\n<p>I pescatori italiani, maestri di fantasia, gli hanno dato mille nomi: a Genova lo chiamano &quot;Pescio vacca&quot;, a Napoli &quot;Vacca e mare&quot;, a Molfetta &quot;Patesse a ddo capre&quot;. Se scendi in Sicilia, a Messina diventa &quot;Taddarita&quot; (pipistrello) e a Catania &quot;Pisci sceccu&quot; (pesce asino), mentre a Trieste lo conoscono devotamente come &quot;Vescovo&quot;.</p>\n<p>🌊 <strong>Habitat e abitudini</strong></p>\n<p>È una creatura <strong>epipelagica</strong>, cioè ama vivere in mare aperto o sulle piattaforme continentali, senza mai rintanarsi sul fondo. Lo trovi in tutto il Mar Mediterraneo (tranne nel Mar Nero) e nell&#39;Atlantico orientale (dal Portogallo al Senegal, Canarie incluse). Solitamente naviga nei primi 50 metri d&#39;acqua, ma è un subacqueo estremo: può compiere immersioni repentine fino a 600-700 metri nel buio degli abissi, toccando record registrati di oltre 1.100 metri di profondità!</p>\n<p>Cosa mangia un bestione di una tonnellata? Briciole. È un <strong>filtratore planctofago</strong>. Spalanca la bocca e usa le &quot;corna&quot; cefaliche come un imbuto per incanalare acqua, filtrando zooplancton (soprattutto krill come la <em>Meganyctiphanes norvegica</em>), minuscoli crostacei e piccoli pesci che vivono in banchi, come acciughe e sardine. </p>\n<p>È un animale che puoi incontrare da solo o in piccoli gruppi (sono state viste aggregazioni fino a 18 esemplari). Di notte tende a restare sopra il termoclino (lo strato dove l&#39;acqua cambia bruscamente temperatura) per banchettare con il krill che risale in superficie. Si sposta molto: in estate predilige le acque ricche di nutrienti del Mediterraneo occidentale e centrale, mentre d&#39;inverno migra verso le acque più miti del bacino di Levante.</p>\n<p>La riproduzione è roba per chi ha pazienza da vendere. È <strong>ovoviviparo</strong>: l&#39;uovo si schiude nel grembo materno e il piccolo cresce nutrendosi del tuorlo e di uno speciale &quot;latte uterino&quot; ricco di grassi e proteine. La gestazione dura la bellezza di <strong>24-25 mesi</strong>, e la madre partorisce quasi sempre un solo piccolo (raramente due). Ma che neonato: appena partorito d&#39;estate, il cucciolo è già largo 1,8 metri e pesa 10 kg!</p>\n<p>🎣 <strong>Pesca e rapporto con l&#39;uomo</strong></p>\n<p>Per la lista IUCN oggi è <em>In pericolo critico</em>, il gradino più alto prima dell&#39;estinzione in natura: <strong>la specie è sull&#39;orlo del baratro</strong>. Ha un tasso riproduttivo troppo basso per sopportare i danni causati dall&#39;uomo.</p>\n<p>Storicamente si pescava con le &quot;feluche&quot; nello Stretto di Messina usando gli arpioni, ma il vero massacro è accidentale (il cosiddetto <em>bycatch</em>). Finisce incastrato in reti a strascico, tonnare, palamiti per il pesce spada e, fino a qualche anno fa, nelle micidiali &quot;spadare&quot; (le reti derivanti pelagiche, oggi vietate). L&#39;unica vera pesca mirata nel Mediterraneo si è registrata lungo la Striscia di Gaza, dove tra febbraio e aprile i pescatori locali, usando reti a circuizione (<em>purse seines</em>), intercettavano le grandi aggregazioni stagionali, arrivando a catturare oltre 500 esemplari nel solo 2013.</p>\n<p>A livello commerciale, la carne è considerata di scarso valore, usata come fonte di proteine a basso costo o esca per squali, mentre la pelle finisce a volte nell&#39;industria del pellame. Il vero dramma è il mercato asiatico: le sue <strong>branchiospine</strong> (le piastre branchiali usate per filtrare) sono vendute a peso d&#39;oro per la medicina tradizionale cinese. </p>\n<p>🍴 <strong>A tavola</strong></p>\n<p>Stagione ottimale? Consistenza delle carni? Come valutarlo al banco?\n<em>Fermiamo subito le padelle!</em> Se vedi un diavolo di mare sul bancone del pesce, chiama la Guardia Costiera. </p>\n<p>Per la legislazione italiana ed europea questa è una specie da <strong>SEMAFORO ROSSO</strong> assoluto. È <strong>severamente vietato pescare, avere a bordo, trasbordare o vendere</strong> la manta mediterranea. Il divieto è totale e vale anche in caso di esemplari rinvenuti già morti. È protetta dalle convenzioni di Berna, Bonn, Barcellona e dalla CITES. </p>\n<p>In passato, nei porti del sud Italia o in Nord Africa, qualche ricetta tradizionale locale prevedeva di stufarne le carni, descritte come fibrose e dal sapore forte, ma oggi non è più materia da cucina. \n<strong>Il consiglio del pescatore di esperienza:</strong> &quot;Se stai pescando a traina d&#39;altura o a palamito e ti accorgi di aver allamato un diavolo di mare, non provare a issarlo a bordo. Non tirarlo mai per le appendici cefaliche o per le fessure branchiali, gli distruggeresti gli organi interni. Taglia il terminale il più vicino possibile all&#39;amo e restituiscigli il mare. Guardarlo volare via nel blu è l&#39;unica ricetta che ti darà soddisfazione&quot;.</p>\n<p>🤩 <strong>Lo sapevi che…</strong></p>\n<ul>\n<li><strong>Giostra acquatica:</strong> L&#39;aspetto &quot;diabolico&quot; non spaventa tutti. Lungo le coste del Senegal, i ragazzi del posto fanno il bagno insieme a questi giganti inoffensivi e si divertono ad aggrapparsi alla loro coda per farsi trascinare nell&#39;acqua come su una giostra.</li>\n<li><strong>Voli da una tonnellata:</strong> Nonostante una mole che può superare i mille chili, il diavolo di mare ha una forza muscolare spaventosa che gli permette di lanciarsi in spettacolari salti balistici, uscendo completamente dall&#39;acqua per poi ricadere con tonfi fragorosi, forse per liberarsi dai parassiti o per comunicare.</li>\n<li><strong>Un aculeo sulla coda:</strong> A differenza della gigantesca manta oceanica, il diavolo di mare è l&#39;unica mobula al mondo ad essere armata: ha un corto aculeo seghettato alla base della coda. Non risulta velenoso e l&#39;animale è innocuo per l&#39;uomo.</li>\n<li><strong>Spugne di plastica:</strong> Essendo grandi filtratori, ingoiano quantità industriali di acqua. Purtroppo, il Mediterraneo vanta la triste concentrazione di 1,25 milioni di frammenti di microplastica per chilometro quadrato. I diavoli di mare ingeriscono questa plastica e gli inquinanti associati (ftalati, PCB), che alterano il loro delicatissimo sistema ormonale.</li>\n</ul>\n",
+  "ricette": [],
+  "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_primo-piano-habitat_2026-07-24T07-56-18.webp",
+  "gallery": [
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_primo-piano-habitat_2026-07-24T07-56-18.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_habitat-largo_2026-07-24T07-56-20.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_azione_2026-07-24T07-56-22.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_sociale_2026-07-24T07-56-24.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_dettaglio-hd_2026-09-05T14-53-01.webp"
+  ],
+  "source": "atlas",
+  "publishedAt": "2026-12-26T06:30:04.984Z",
+  "previousNames": [
+    "Manta mediterranea"
+  ],
+  "classification": {
+    "zones": [
+      "pelagici",
+      "costa"
+    ],
+    "habitat": "pelagici",
+    "source": "FishBase",
+    "evidence": "Marine; pelagic-neritic; depth 0-700 m",
+    "water": {
+      "marine": true,
+      "brackish": false,
+      "fresh": false
+    },
+    "at": "2026-12-26T06:30:54.388Z"
+  }
+}

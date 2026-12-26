@@ -232,6 +232,14 @@
     "publishedAt": "2026-07-13T08:50:09.977Z"
   },
   {
+    "id": "manta-mediterranea",
+    "name": "Diavolo di mare",
+    "scientificName": "Mobula mobular",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/manta-mediterranea/chatgpt_primo-piano-habitat_2026-07-24T07-56-18.webp",
+    "publishedAt": "2026-12-26T06:30:04.984Z"
+  },
+  {
     "id": "donzella",
     "name": "Donzella",
     "scientificName": "Coris julis",
