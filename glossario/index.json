@@ -648,6 +648,14 @@
     "publishedAt": "2026-07-12T17:51:04.026Z"
   },
   {
+    "id": "lepidopus-caudatus",
+    "name": "Pesce sciabola",
+    "scientificName": "Lepidopus caudatus",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/lepidopus-caudatus/chatgpt_primo-piano-habitat_2026-09-09T12-41-25.webp",
+    "publishedAt": "2026-12-27T06:30:04.227Z"
+  },
+  {
     "id": "pesce-serra",
     "name": "Pesce serra",
     "scientificName": "Pomatomus saltatrix",
