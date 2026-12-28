@@ -1,0 +1,68 @@
+{
+  "id": "alaccia",
+  "name": "Alaccia",
+  "scientificName": "Sardinella aurita",
+  "family": "Dorosomatidae (storicamente classificata anche sotto la famiglia Clupeidae).",
+  "category": "pesce_vertebrato",
+  "description": "L'Alaccia è un pesce azzurro molto simile alla comune sardina, dalla quale si distingue per il corpo più tozzo e voluminoso, l'assenza di striature sull'opercolo branchiale, una peculiare linea dorata longitudinale sui fianchi e un'evidente macchia nera sul bordo posteriore delle branchie. È una specie intensamente gregaria che forma enormi banchi in costante migrazione, e presenta un comportamento fototattico, disperdendosi in superficie durante la notte per mangiare.",
+  "habits": "* Pesca professionale con il **cianciolo**, una speciale rete a circuizione galleggiante altamente selettiva che non danneggia i fondali. Nella pesca sportiva le reti a circuizione e i ciancioli sono vietati. * Pesca professionale con la **lampara**, che sfrutta una fonte luminosa accesa durante le notti buie per richiamare il plancton e, di conseguenza, far affiorare i banchi di alacce. Nella pesca sportiva l'uso di fonti luminose è vietato. * Pesca sportiva a **traina**, particolarmente proficua considerando l'aggressività e la voracità dell'alaccia in caccia. * Pesca con **esche artificiali e naturali** montate su lenze (es. sabiki), utilizzando gli stessi inganni tradizionalmente rivolti alla cattura di sgombri e sugarelli, ai quali abbocca facilmente.",
+  "habitat": "Specie pelagica e neritica oceanodroma, predilige acque limpide e saline con temperature tra i 18°C e i 25°C. Vive dalle acque vicine alla costa fino al limite della piattaforma continentale, dalla superficie fino a 350 metri di profondità (forse anche oltre); nella stagione calda scende sotto il termoclino, fino a 200-300 metri.",
+  "diet": "Prevalentemente planctivora; si nutre di zooplancton (copepodi, misidacei, larve di decapodi, anfipodi) e, in misura maggiore negli stadi giovanili, di fitoplancton (diatomee).",
+  "size": {
+    "min": 25,
+    "max": 41
+  },
+  "averageSize": "25 cm.",
+  "weight": {
+    "min": 0,
+    "max": 0.42
+  },
+  "pesoText": "0,42 kg.",
+  "maxAge": "7 anni.",
+  "locations": [
+    "Tirreno",
+    "Adriatico",
+    "Ionio",
+    "Mar Ligure",
+    "Sicilia",
+    "Mediterraneo",
+    "Atlantico"
+  ],
+  "regioniText": "Mar Mediterraneo e Mar Nero, Atlantico orientale da Gibilterra al Sudafrica (Canarie comprese) e Atlantico occidentale da Cape Cod (Stati Uniti) all'Argentina, compresi il Golfo del Messico e il Mar dei Caraibi. In Italia è presente nel Mar Ligure, nel Mar Tirreno, nel Mar Ionio e nel Mar Adriatico: è più abbondante nei mari meridionali, soprattutto nel Canale di Sicilia (famosissima a Lampedusa) e nello Ionio, ma dall'inizio di questo secolo, con il riscaldamento delle acque, è diventata comune anche lungo le coste settentrionali del Mediterraneo.",
+  "iucnStatus": "LC (Least Concern - Rischio minimo) - Specie molto abbondante su un vastissimo areale e caratterizzata da una crescita rapida e un'alta resilienza, sebbene subisca pesanti riduzioni numeriche in specifiche zone (es. Africa occidentale) a causa della sovrapesca industriale.",
+  "fishingRequirements": "Per l'alaccia non è prevista una taglia minima specifica: la specie non compare fra le taglie minime per il Mediterraneo del Reg. (UE) 2019/1241 (Allegato IX, Parte A), che invece la prevede per la sardina (11 cm) e per l'acciuga (9 cm), né nell'elenco dell'art. 87 del D.P.R. 1639/1968, che per le specie non elencate considera novellame, da rigettare in mare, i pesci sotto i 7 cm. Per la pesca sportiva vale il limite di 5 kg di pescato al giorno a persona, salvo un singolo pesce più pesante (art. 142 del D.P.R. 1639/1968), ed è vietato vendere il pescato. Ai pescatori sportivi sono vietati anche le reti a circuizione e i ciancioli (art. 17 del Reg. (CE) 1967/2006) e l'uso di fonti luminose come la lampara (art. 140 del D.P.R. 1639/1968). Non esiste un fermo biologico specifico per l'alaccia: il periodo in cui si trova al banco, indicativamente da maggio a novembre, dipende dai branchi e dalla pesca con la lampara, non da un divieto. I fermi pesca previsti in Italia riguardano alcuni attrezzi e flotte della pesca professionale, come lo strascico, non la singola specie.",
+  "badges": {
+    "protected": false,
+    "alien": null,
+    "venomous": false,
+    "stinging": false,
+    "vulnerable": false
+  },
+  "curiosita": "<p>🐟 <strong>Chi è</strong></p>\n<p>Immagina di essere su una piccola barca di spugnari siciliani a fine Ottocento, in mare aperto per tre mesi verso le coste africane. Cosa mangi per sopravvivere e trovare l&#39;energia? Lei, l&#39;Alaccia. </p>\n<p>Conosciuta dalla scienza come <em>Sardinella aurita</em>, questa instancabile nuotatrice appartiene alla famiglia delle Dorosomatidae (anche se storicamente è sempre stata infilata tra le Clupeidae, la grande famiglia del pesce azzurro). Le dimensioni medie al banco si aggirano sui 25 centimetri, ma le fonti litigano di brutto sui record: c&#39;è chi afferma si fermi a 30 centimetri e chi giura di aver tirato a bordo bestioni da 41 centimetri per oltre 400 grammi di peso. Se riesce a sfuggire alle reti e ai predatori, in mare se la cava alla grande, vivendo fino a 7 anni.</p>\n<p>🔍 <strong>Come riconoscerlo</strong></p>\n<p>A un occhio distratto potrebbe sembrare una semplice sardina gigante, ma non farti fregare. Il corpo è allungato ma decisamente più tozzo, alto e compresso lateralmente rispetto alla &quot;cugina&quot;. Il dorso è blu-verdastro scuro, mentre i fianchi sfolgorano di un argento brillante tendente all&#39;ottone. </p>\n<p>Per riconoscerla senza ombra di dubbio, cerca i suoi <strong>segni particolari</strong>: una inconfondibile <strong>macchia nera</strong> sul bordo posteriore dell&#39;opercolo (la piastra ossea che protegge le branchie), affiancata da un <strong>punto dorato</strong>, e una sottile <strong>linea longitudinale dorata</strong> che le attraversa tutto il fianco. Sulla testa presenta anche delle piccole striature, mentre le manca del tutto la raggiera sull&#39;opercolo tipica della sardina. </p>\n<p>A livello regionale i nomi si sprecano: in Italia la chiamano spesso <strong>salacca</strong>, e in Liguria fanno confusione usando il termine &quot;alaccia&quot; per indicare pesci del tutto diversi come la cheppia. In Spagna è l&#39;<em>alacha</em>, che diventa <em>alatxa</em> in Catalogna o <em>sardina arencada</em> alle Canarie.</p>\n<p>🌊 <strong>Habitat e abitudini</strong></p>\n<p>È un instancabile viaggiatore pelagico (oceanodromo) che si muove in branchi o &quot;scuole&quot; mastodontiche tra l&#39;oceano Atlantico, il mar Mediterraneo e il Golfo del Messico. Ama le acque salate, chiare e calde, con temperature comprese tra i 18°C e i 25°C. </p>\n<p>La sua routine è un continuo ascensore verticale dettato dalla luce: di giorno resta più in profondità e, nella stagione calda, scende sotto il termoclino (il confine con le acque più fredde) fino a 200-300 metri, e può arrivare a 350; di notte invece il branco sale in superficie e si sparpaglia per mangiare. L&#39;alaccia è una bocca voracissima: filtra l&#39;acqua per mangiare fitoplancton (diatomee, importantissime per i giovani esemplari), ma è anche e soprattutto un cacciatore attivo di zooplancton, crostacei, larve e krill. La sua <strong>riproduzione</strong> non ha un calendario fisso: depone le uova pelagiche un po&#39; tutto l&#39;anno, ma fa registrare dei picchi pazzeschi in base all&#39;upwelling (la risalita di correnti fredde ricche di nutrienti dal fondo), che nel Mediterraneo coincide con l&#39;estate.</p>\n<p>🎣 <strong>Pesca e rapporto con l&#39;uomo</strong></p>\n<p>I pescatori professionisti le danno la caccia nelle notti più buie e con il mare a tavola, calando in acqua la <strong>lampara</strong>, una potente luce che attira il plancton e fa emergere dal buio nuvole di alacce affamate. A quel punto le accerchiano con il <strong>cianciolo</strong>, una rete a circuizione galleggiante geniale perché è selettiva e non distrugge i fondali. Dal lato sportivo, l&#39;alaccia ti farà divertire: a differenza delle alici, ha un&#39;indole molto aggressiva e abbocca senza troppi complimenti alle esche artificiali usate per gli sgombri, o pescando a traina. </p>\n<p>Come sta la specie? La IUCN la classifica come <strong>Rischio minimo (LC)</strong> a livello globale, ma la situazione è tragicamente a due facce: mentre nel Mediterraneo abbonda, nell&#39;Africa Occidentale (tra Mauritania, Senegal e Gambia) lo stock è letteralmente in crisi profonda a causa di una spietata sovrapesca industriale.</p>\n<p>🍴 <strong>A tavola</strong></p>\n<p>La stagione d&#39;oro per comprarle va da maggio a novembre. <strong>Il trucco del pescatore al banco del mercato:</strong> non limitarti a guardare l&#39;occhio vivo e le branchie rosse; cerca la <strong>linea mediana dorata</strong> sul fianco. Quella fascia sbiadisce dopo la morte del pesce: più è viva e accesa, più l&#39;alaccia è fresca. </p>\n<p>Le sue carni sono una bomba di salute: ricchissime di proteine, Omega 3 e vitamine, ma spesso il grande pubblico la snobba perché è letteralmente imbottita di spine sottili ed è più &quot;grassa&quot; della sardina. \nEcco le preparazioni per esaltarla:</p>\n<ul>\n<li><strong>La frittura ruspante</strong>: nelle famiglie di Lampedusa si mangia freschissima, semplicemente fritta, arricchita con origano, timo, finocchietto e peperoncino per spingere al massimo i sapori dell&#39;isola.</li>\n<li><strong>Impanata e scottata (alla siciliana)</strong>: squamata, deliscata aprendola &quot;a libro&quot;, passata nel pangrattato e parmigiano, per poi essere scottata su un intingolo stufato di peperoni, cipolla e capperi. </li>\n<li><strong>Sotto sale (alla lampedusana)</strong>: L&#39;Alaccia salata di Lampedusa, prodotto tradizionale dell&#39;isola, in passato inserito anche fra i Presìdi Slow Food. I filetti carnosi maturano nel sale fino a 4 mesi e finiscono in vasetti sott&#39;olio. Perfetta per dare una spinta pazzesca ai sughi e agli antipasti.</li>\n</ul>\n<p>🤩 <strong>Lo sapevi che…</strong></p>\n<ul>\n<li><strong>Pasto da naufraghi:</strong> L&#39;Alaccia salata è diventata una tradizione quasi per caso. I pescatori lampedusani dell&#39;Ottocento dovevano navigare per mesi fino in Tunisia e Libia per pescare spugne. Essendo un pesce altamente deperibile, impararono a salarla sulle barche in legno per avere una scorta quotidiana di cibo durante i viaggi massacranti.</li>\n<li><strong>Sangue blu... ma ambrato:</strong> Come succede con le alici, durante la paziente maturazione sotto sale delle alacce (un processo osmotico ed enzimatico che dura mesi) si raccoglie un liquido ambrato e profumatissimo, simile alla colatura di alici: un siero carico di <em>umami</em>, parente del <em>garum</em> degli antichi Romani. </li>\n<li><strong>Il pesce che surfa il clima:</strong> L&#39;alaccia è una formidabile sentinella del cambiamento climatico. Essendo una specie termofila (amante del caldo), con il riscaldamento globale sta invadendo territori prima freddi, spostandosi a nord lungo l&#39;Atlantico di ben 181 km ogni decennio. Nel Mar Egeo, questo ha portato le catture a moltiplicarsi di 30 volte.</li>\n<li><strong>Stomaci d&#39;acciaio (e amanti del brivido):</strong> L&#39;alaccia ha una plasticità alimentare sbalorditiva. A differenza delle sarde e acciughe con cui compete, è emerso che riesce a cacciare e digerire persino organismi gelatinosi come <strong>meduse e sifonofori</strong>, prede quasi del tutto ignorate dagli altri pesci!</li>\n</ul>\n",
+  "ricette": [],
+  "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/alaccia/chatgpt_primo-piano-habitat_2026-09-09T12-43-05.webp",
+  "gallery": [
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/alaccia/chatgpt_primo-piano-habitat_2026-09-09T12-43-05.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/alaccia/chatgpt_habitat-largo_2026-09-09T12-43-11.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/alaccia/chatgpt_azione_2026-09-09T12-43-12.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/alaccia/chatgpt_sociale_2026-09-09T12-43-14.webp",
+    "https://cup8info-fishing.github.io/cup8-glossario/glossario/alaccia/chatgpt_dettaglio-hd_2026-09-09T12-43-15.webp"
+  ],
+  "source": "atlas",
+  "publishedAt": "2026-12-28T06:30:05.720Z",
+  "classification": {
+    "zones": [
+      "pelagici",
+      "costa"
+    ],
+    "habitat": "pelagici",
+    "source": "FishBase",
+    "evidence": "Marine; brackish; pelagic-neritic; depth 0-350 m",
+    "water": {
+      "marine": true,
+      "brackish": true,
+      "fresh": false
+    },
+    "at": "2026-12-28T06:30:30.276Z"
+  }
+}
