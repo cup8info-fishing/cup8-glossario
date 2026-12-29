@@ -512,6 +512,14 @@
     "publishedAt": "2026-10-17T05:30:37.887Z"
   },
   {
+    "id": "mantis-shrimp",
+    "name": "Pannocchia",
+    "scientificName": "Squilla mantis",
+    "category": "invertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/mantis-shrimp/chatgpt_primo-piano-habitat_2026-09-09T12-46-32.webp",
+    "publishedAt": "2026-12-29T06:30:04.645Z"
+  },
+  {
     "id": "passera",
     "name": "Passera",
     "scientificName": "Platichthys flesus",
