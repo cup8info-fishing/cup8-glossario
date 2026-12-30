@@ -1,6 +1,6 @@
 {
-  "versione": 5,
-  "aggiornato": "2026-11-17",
+  "versione": 7,
+  "aggiornato": "2026-12-30",
   "fermi": [
     {
       "id": "it-riccio",
@@ -30,6 +30,7 @@
       "specie": [
         "palinurus-elephas",
         "homarus-gammarus",
+        "astice-",
         "aragosta-"
       ],
       "nome": "Aragosta e astice",
@@ -235,6 +236,7 @@
         "palinurus-elephas",
         "palinurus-mauritanicus",
         "homarus-gammarus",
+        "astice-",
         "maja-squinado",
         "aragosta-",
         "granseola"
@@ -287,6 +289,97 @@
       ],
       "norma": "Regolamento regionale del Veneto 3 gennaio 2023, n. 1, art. 29, comma 1, lett. j): vietata dal 1° gennaio al 31 marzo in tutte le acque regionali",
       "fonte": "https://elezioni2020.regione.veneto.it/documents/6757143/0/Regolamento+regionale+1-2023-Modificato/5b07b4ed-cd7b-4c83-b7b6-a8d1394b0857"
+    },
+    {
+      "id": "it-tonno-rosso-2027-prima",
+      "regione": "Italia",
+      "specie": [
+        "thunnus-thynnus"
+      ],
+      "nome": "Tonno rosso",
+      "dal": [
+        1,
+        1
+      ],
+      "al": [
+        6,
+        15
+      ],
+      "anni": [
+        2027,
+        2028
+      ],
+      "norma": "Decreto direttoriale MASAF 1° aprile 2026, n. 156886: Campagna di pesca del tonno rosso – triennio 2026, 2027 e 2028, art. 11, commi 1, 2 e 3: «La pesca sportiva/ricreativa è consentita alle imbarcazioni munite di apposita autorizzazione, nel periodo compreso tra il 16 giugno e il 14 ottobre.»",
+      "fonte": "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F2%252Fa%252FD.f899d3f49af9ab5ef6a5/P/BLOB%3AID%3D24459/E/pdf?mode=download"
+    },
+    {
+      "id": "it-tonno-rosso-2027-dopo",
+      "regione": "Italia",
+      "specie": [
+        "thunnus-thynnus"
+      ],
+      "nome": "Tonno rosso",
+      "dal": [
+        10,
+        15
+      ],
+      "al": [
+        12,
+        31
+      ],
+      "anni": [
+        2027,
+        2028
+      ],
+      "norma": "Decreto direttoriale MASAF 1° aprile 2026, n. 156886: Campagna di pesca del tonno rosso – triennio 2026, 2027 e 2028, art. 11, commi 1, 2 e 3: «La pesca sportiva/ricreativa è consentita alle imbarcazioni munite di apposita autorizzazione, nel periodo compreso tra il 16 giugno e il 14 ottobre.»",
+      "fonte": "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F2%252Fa%252FD.f899d3f49af9ab5ef6a5/P/BLOB%3AID%3D24459/E/pdf?mode=download"
+    },
+    {
+      "id": "it-lampuga-2027",
+      "regione": "Italia",
+      "specie": [
+        "coryphaena-hippurus"
+      ],
+      "nome": "Lampuga",
+      "dal": [
+        1,
+        1
+      ],
+      "al": [
+        8,
+        14
+      ],
+      "anni": [
+        2027,
+        2028
+      ],
+      "norma": "Decreto direttoriale MASAF 10 agosto 2026, n. 0389388: Disposizioni sulla pesca della LAMPUGA (Coryphaena hippurus) condotta con l'uso di dispositivi di concentrazione del pesce («FAD») nel Mar Mediterraneo - annualità 2026, 2027 e 2028, art. 2: «La pesca ricreativa della lampuga è autorizzata dal 15 agosto al 31 dicembre di ogni anno e il numero massimo di catture è limitato a 10 kg o a cinque esemplari di qualsiasi taglia, per persona, al giorno.»",
+      "fonte": "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F0%252F8%252FD.1ca847765e85f9a79bdd/P/BLOB%3AID%3D25031/E/pdf?mode=download"
+    },
+    {
+      "id": "sardegna-riccio-2027",
+      "regione": "Sardegna",
+      "specie": [
+        "paracentrotus-lividus",
+        "riccio-di-mare"
+      ],
+      "nome": "Riccio di mare",
+      "dal": [
+        1,
+        1
+      ],
+      "al": [
+        12,
+        31
+      ],
+      "anni": [
+        2027,
+        2028,
+        2029
+      ],
+      "norma": "Decreto dell'Assessore dell'Agricoltura e Riforma agro-pastorale n. 55 del 22.12.2026: Attuazione del Decreto n. 41/4072 del 19 ottobre 2026, recante misure di tutela della risorsa riccio di mare (Paracentrotus lividus) e interventi a sostegno degli operatori del settore, a seguito della Decisione della Commissione europea C(2026) 9363 final del 14 dicembre 2026, art. 1: «è disposto, a decorrere dal 1 gennaio 2027, fino al 31 dicembre 2029, il divieto della pesca (arresto temporaneo dell'attività di pesca) e della detenzione, del trasporto, dello sbarco e della commercializzazione degli esemplari di riccio di mare (Paracentrotus lividus) pescati nello spazio marittimo prospiciente il territorio della Regione Sardegna e relativi prodotti derivati freschi.»",
+      "fonte": "https://files.regione.sardegna.it/squidex/api/assets/redazionaleras/cee0b3f4-9a81-40aa-9806-7dda0fedb0c7/decreto-attuazione-fermo-ricci-signed-1.pdf"
     }
-  ]
+  ],
+  "staccate": []
 }
