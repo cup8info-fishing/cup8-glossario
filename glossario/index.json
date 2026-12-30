@@ -176,6 +176,14 @@
     "publishedAt": "2026-12-13T06:40:03.242Z"
   },
   {
+    "id": "cheppia",
+    "name": "Cheppia",
+    "scientificName": "Alosa fallax",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/cheppia/chatgpt_primo-piano-habitat_2026-09-09T12-47-55.webp",
+    "publishedAt": "2026-12-30T06:30:06.687Z"
+  },
+  {
     "id": "chimaera-monstrosa",
     "name": "Chimera",
     "scientificName": "Chimaera monstrosa",
