@@ -24,6 +24,14 @@
     "publishedAt": "2026-12-28T06:30:05.720Z"
   },
   {
+    "id": "alborella",
+    "name": "Alborella",
+    "scientificName": "Alburnus arborella",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/alborella/chatgpt_primo-piano-habitat_2026-09-09T12-49-08.webp",
+    "publishedAt": "2026-12-31T06:30:04.194Z"
+  },
+  {
     "id": "bonito",
     "name": "Alletterato",
     "scientificName": "Euthynnus alletteratus",
