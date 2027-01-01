@@ -896,6 +896,14 @@
     "publishedAt": "2026-10-24T05:30:13.756Z"
   },
   {
+    "id": "squalo-capopiatto",
+    "name": "Squalo capopiatto",
+    "scientificName": "Hexanchus griseus",
+    "category": "pesce_vertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/squalo-capopiatto/chatgpt_primo-piano-habitat_2026-09-09T12-49-44.webp",
+    "publishedAt": "2027-01-01T06:30:04.124Z"
+  },
+  {
     "id": "stella-marina-rossa",
     "name": "Stella marina rossa",
     "scientificName": "Echinaster sepositus",
