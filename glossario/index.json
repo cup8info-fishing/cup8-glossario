@@ -1024,6 +1024,14 @@
     "publishedAt": "2026-09-01T10:11:18.648Z"
   },
   {
+    "id": "totano",
+    "name": "Totano",
+    "scientificName": "Todarodes sagittatus",
+    "category": "invertebrato",
+    "imageUrl": "https://cup8info-fishing.github.io/cup8-glossario/glossario/totano/chatgpt_primo-piano-habitat_2026-09-09T12-51-06.webp",
+    "publishedAt": "2027-01-02T06:30:06.665Z"
+  },
+  {
     "id": "trachinus-draco",
     "name": "Tracina drago",
     "scientificName": "Trachinus draco",
